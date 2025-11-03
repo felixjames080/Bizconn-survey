@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BIZCONN MARKET SURVEY</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <main class="container">
+    <h1>BIZCONN SURVEY</h1>
+    <hr>
+    <!-- <p class="hint">All fields are required to proceed. Personal details will be saved locally for reuse and also submitted to the Bizconn backend endpoint.</p> -->
+
+    <form id="surveyForm" aria-required="true">
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="fullName">Full Name</label>
+        <!-- NOTE: set to required per user instruction to require all answers -->
+        <input id="fullName" name="fullName" type="text" placeholder="Your full name" required />
+
+        <label>Age Range</label required>
+        <div class="radios" role="group" aria-labelledby="ageRangeLabel">
+          <label><input type="radio" name="ageRange" value="Under 18" required> Under 18</label>
+          <label><input type="radio" name="ageRange" value="18-25"> 18–25</label>
+          <label><input type="radio" name="ageRange" value="26-35"> 26–35</label>
+          <label><input type="radio" name="ageRange" value="36-45"> 36–45</label>
+          <label><input type="radio" name="ageRange" value="46+"> 46+</label>
+        </div>
+
+        <label>Gender</label required>
+        <div class="radios">
+          <label><input type="radio" name="gender" value="Male" required> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Prefer not to say"> Prefer not to say</label>
+        </div>
+
+        <label for="dataNumber">Data Number</label required>
+        <input id="dataNumber" name="dataNumber" type="text" placeholder="e.g. 0801xxxxxxx" required />
+
+    
+        <label for="location">Location (City / State)</label required>
+        <input id="location" name="location" type="text" placeholder="City, State" required />
+      </fieldset>
+
+      
+      <fieldset>
+        <legend>Section A: Shopping Habits</legend>
+
+        <label>1. How often do you shop online?</label>
+        <div class="radios">
+          <label><input type="radio" name="q1" value="Very frequently" required> Very frequently</label>
+          <label><input type="radio" name="q1" value="Occasionally"> Occasionally</label>
+          <label><input type="radio" name="q1" value="Rarely"> Rarely</label>
+          <label><input type="radio" name="q1" value="Never"> Never</label>
+        </div>
+        <p>
+
+        </p>
+
+        
+
+        <label>2. Which platforms do you currently shop on? (select at least one)</label>
+        <div class="checkboxes" data-required-group="platforms" required>
+          <label><input type="checkbox" name="platforms" value="Jumia"> Jumia</label>
+          <label><input type="checkbox" name="platforms" value="Konga"> Konga</label>
+          <label><input type="checkbox" name="platforms" value="Amazon"> Amazon</label>
+          <label><input type="checkbox" id="platformsOthersCB" name="platforms" value="Others"> Others</label>
+          <input id="platformsOthers" name="platformsOthers" type="text" placeholder="Please specify" disabled>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>3. What are the biggest challenges you face with online shopping? (select at least one)</label>
+        <div class="checkboxes" data-required-group="challenges" required>
+          <label><input type="checkbox" name="challenges" value="High prices"> High prices</label>
+          <label><input type="checkbox" name="challenges" value="Delayed delivery"> Delayed delivery</label>
+          <label><input type="checkbox" name="challenges" value="Payment insecurity"> Payment insecurity</label>
+          <label><input type="checkbox" name="challenges" value="Poor customer service"> Poor customer service</label>
+          <label><input type="checkbox" id="challengesOthersCB" name="challenges" value="Others"> Others</label>
+          <input id="challengesOthers" name="challengesOthers" type="text" placeholder="Please specify" disabled>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>4. How satisfied are you with current e-commerce platforms?</label>
+        <div class="radios" required>
+          <label><input type="radio" name="q4" value="Very satisfied" required> Very satisfied</label>
+          <label><input type="radio" name="q4" value="Somewhat satisfied"> Somewhat satisfied</label>
+          <label><input type="radio" name="q4" value="Neutral"> Neutral</label>
+          <label><input type="radio" name="q4" value="Dissatisfied"> Dissatisfied</label>
+          <label><input type="radio" name="q4" value="Very dissatisfied"> Very dissatisfied</label>
+        </div>
+         <p>
+            
+        </p>
+      </fieldset>
+
+
+      <fieldset>
+        <legend>Section B: Installmental Purchase and Fast Delivery Feature</legend>
+
+        <label>5. Would you be interested in buying products on installment?</label>
+        <div class="radios">
+          <label><input type="radio" name="q5" value="Yes" required> Yes</label>
+          <label><input type="radio" name="q5" value="No"> No</label>
+          <label><input type="radio" name="q5" value="Maybe"> Maybe</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>6. How many installments would you prefer?</label>
+        <div class="radios" required>
+          <label><input type="radio" name="q6" value="2" required> 2</label>
+          <label><input type="radio" name="q6" value="3"> 3</label>
+          <label><input type="radio" name="q6" value="4"> 4</label>
+          <label><input type="radio" name="q6" value=">4+"> More than 4</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>7. If assured of 24-hour delivery once full payment is completed, how likely would you use this service?</label>
+        <div class="radios" required>
+          <label><input type="radio" name="q7" value="Very likely" required> Very likely</label>
+          <label><input type="radio" name="q7" value="Likely"> Likely</label>
+          <label><input type="radio" name="q7" value="Unsure"> Unsure</label>
+          <label><input type="radio" name="q7" value="Unlikely"> Unlikely</label>
+        </div>
+        <p>
+            
+        </p>
+        <label>8. What product categories would you most likely buy on installment? (select at least one)</label>
+        <div class="checkboxes" data-required-group="categories">
+          <label><input type="checkbox" name="categories" value="Electronics"> Electronics</label>
+          <label><input type="checkbox" name="categories" value="Phones & Gadgets"> Phones & Gadgets</label>
+          <label><input type="checkbox" name="categories" value="Fashion"> Fashion</label>
+          <label><input type="checkbox" name="categories" value="Furniture"> Furniture</label>
+          <label><input type="checkbox" name="categories" value="Home Appliances"> Home Appliances</label>
+          <label><input type="checkbox" name="categories" value="Groceries"> Groceries</label>
+          <label><input type="checkbox" id="categoriesOthersCB" name="categories" value="Others"> Others</label>
+          <input id="categoriesOthers" name="categoriesOthers" type="text" placeholder="Please specify" disabled>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>9. What payment method do you prefer for installments?</label>
+        <div class="radios">
+          <label><input type="radio" name="q9" value="Bank transfer" required> Bank transfer</label>
+          <label><input type="radio" name="q9" value="Debit card auto-pay"> Debit card auto-pay</label>
+          <label><input type="radio" name="q9" value="Mobile wallet"> Mobile wallet</label>
+          <label><input type="radio" name="q9" value="Cash deposit"> Cash deposit</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>10. What would make you trust BIZCONN for installment-based purchases? (select at least one)</label>
+        <div class="checkboxes" data-required-group="trustFactors">
+          <label><input type="checkbox" name="trustFactors" value="Verified sellers"> Verified sellers</label>
+          <label><input type="checkbox" name="trustFactors" value="Transparent payment tracking"> Transparent payment tracking</label>
+          <label><input type="checkbox" name="trustFactors" value="Fast delivery"> Fast delivery</label>
+          <label><input type="checkbox" name="trustFactors" value="Return/refund assurance"> Return/refund assurance</label>
+          <label><input type="checkbox" name="trustFactors" value="Customer reviews"> Customer reviews</label>
+        </div>
+         <p>
+            
+        </p>
+      </fieldset>
+
+      <hr>
+
+      <fieldset>
+        <legend>Section D: User Experience and Expectation</legend>
+
+        <label>11. How important is it for you that your product is delivered within 24 hours after full payment?</label>
+        <div class="radios">
+          <label><input type="radio" name="q11" value="Extremely important" required> Extremely important</label>
+          <label><input type="radio" name="q11" value="Important"> Important</label>
+          <label><input type="radio" name="q11" value="Slightly important"> Slightly important</label>
+          <label><input type="radio" name="q11" value="Not important"> Not important</label>
+        </div>
+
+        <label>12. Would you recommend BIZCONN to others if it offers secure installment purchases and 24-hour delivery?</label>
+        <div class="radios">
+          <label><input type="radio" name="q12" value="Definitely" required> Definitely</label>
+          <label><input type="radio" name="q12" value="Maybe"> Maybe</label>
+          <label><input type="radio" name="q12" value="Not sure"> Not sure</label>
+          <label><input type="radio" name="q12" value="No"> No</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>13. What additional features would you like BIZCONN to include?</label>
+        <textarea id="q13" name="q13" rows="3" placeholder="List features you'd like" required></textarea>
+
+        <label>14. Do you prefer a mobile app, website, or both for shopping on BIZCONN?</label>
+        <div class="radios">
+          <label><input type="radio" name="q14" value="Mobile App" required> Mobile App</label>
+          <label><input type="radio" name="q14" value="Website"> Website</label>
+          <label><input type="radio" name="q14" value="Both"> Both</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>15. Have you ever thought of operating on a zero impersonation platform?</label>
+        <div class="radios">
+          <label><input type="radio" name="q15" value="Yes" required> Yes</label>
+          <label><input type="radio" name="q15" value="No"> No</label>
+        </div>
+         <p>
+            
+        </p>
+
+        <label>16. Any other comments or suggestions</label>
+        <textarea id="q16" name="q16" rows="3" placeholder="Comments or suggestions" required></textarea>
+
+      </fieldset>
+
+      <div class="actions">
+        <button type="submit">Submit</button>
+        <button type="button" id="resetBtn">Reset</button>
+      </div>
+       <p>
+            
+     </p>
+
+      <div id="formMessage" role="status" aria-live="polite"></div>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
